@@ -2,7 +2,7 @@
 layout: post
 title: "文章标题"
 subtitle: "文章副标题"
-date: "2000-01-01"
+date: "{{date:YYYY-MM-DD}}"
 author: "CLOUDUH"
 header-img: "/cloudu-oss.oss-cn-beijing.aliyuncs.com/blogimg/blog-bg.jpg"
 permalink: "/post/{{date}}"

@@ -13,44 +13,29 @@ baseurl: ""         # for example, '/blog' if your blog hosted on 'host/blog'
 home_page:
   hero_subtitle: "Forever Young, Forever Free"
 
-  # 欢迎区块
+  # 欢迎区块：头像沿用下方的 sidebar-avatar，按钮图标可选 clock / book / camera / user。
   welcome:
     title: "Welcome to my homepage"
-    lines:
-      - "Keep learning, keep building, and keep a record of the process."
-      - "Technology is more interesting when it solves a real problem."
-      - "Small experiments often become the most useful notes."
-      - "Photos preserve the details that memory quietly loses."
-      - "Stay curious, stay patient, and enjoy the journey."
+    intro: "这里有我折腾 Mac 和 NAS 的笔记，也有骑行和自驾路上拍下的风景。"
     buttons:
-      - icon: "📋"
+      - icon: clock
         title: "Recent"
-        subtitle: "Recent posts"
         url: "/recent/"
-      - icon: "📚"
+      - icon: book
         title: "Articles"
-        subtitle: "All articles"
         url: "/blog/"
-      - icon: "📷"
+      - icon: camera
         title: "Gallery"
-        subtitle: "Some photos"
         url: "/gallery/"
-      - icon: "👴"
+      - icon: user
         title: "About"
-        subtitle: "About me"
         url: "/about/"
 
-  # 文章区块：只需填写文章标题，链接、摘要、日期和作者会自动读取。
+  # 文章区块：自动按发布日期倒序展示，limit 控制篇数。
   articles:
     small_title: "RECENT NOTES"
     title: "看看我最近在折腾什么东西"
-    post_titles:
-      - "校园网下 ikuai 路由器 IPv6 配置"
-      - "Mac 鼠标软件排查"
-      - "DailyCheckin 相关设置"
-      - "Zotero 相关设置"
-      - "Synology Data Backup by Hyper Back and Rclone"
-      - "利用 Scrcpy 和 ADB 远程控制安卓手机"
+    limit: 6
 
   # 项目区块：修改 image、subtitle、text 和 url 即可更新卡片与外链。
   projects:
