@@ -9,16 +9,18 @@ layout: home
 {% assign photos = home.photos %}
 
 <section class="home-welcome" aria-labelledby="home-welcome-title">
-    {% if site.sidebar-avatar %}
-    <img class="home-avatar" src="{{ site.sidebar-avatar | relative_url }}" alt="{{ site.title | escape }}" width="100" height="100">
-    {% endif %}
-    <h2 id="home-welcome-title">{{ welcome.title | escape }}</h2>
-    <p class="home-welcome-copy">{{ welcome.intro | escape }}</p>
+    <h1 id="home-welcome-title">{{ welcome.title | escape }}</h1>
+    <div class="home-welcome-copy">
+        {% for line in welcome.lines %}
+        <p>{{ line | escape }}</p>
+        {% endfor %}
+    </div>
     <nav class="home-welcome-links" aria-label="首页快捷导航">
         {% for button in welcome.buttons %}
         <a href="{{ button.url | relative_url }}">
-            {% include home-icon.html icon=button.icon %}
-            {{ button.title | escape }}
+            <span aria-hidden="true">{{ button.icon }}</span>
+            <strong>{{ button.title | escape }}</strong>
+            <small>{{ button.subtitle | escape }}</small>
         </a>
         {% endfor %}
     </nav>
